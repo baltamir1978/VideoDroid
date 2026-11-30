@@ -1,15 +1,21 @@
-# VideoDroid
+<p align="center"><img src="docs/icono.png" width="96" alt="Icono de LinVideo"></p>
 
-En el móvil se llama **LinVideo**. Descarga vídeo y audio de YouTube y de cientos de webs más, con
-yt-dlp y FFmpeg dentro de la app, y busca en 19 webs a la vez.
+<h1 align="center">LinVideo</h1>
 
-Versión para Android de [LinVideo](https://github.com/baltamir1978/LinVideo), la app de Linux. No
-es un port línea a línea: se escribe en Kotlin con LinVideo como especificación, mismos
-comportamientos y mismos textos. El plan está en `LinVideo-Android.md`.
+<p align="center"><b>Descarga vídeo y audio de YouTube y de cientos de webs, y busca en 19 a la vez</b></p>
 
-**Estado: 0.2.4** (25-nov-2026; probada en un Pixel con Android 17 hasta la 0.2.3; la edición YouTube de la 0.2.4, todavía no). Descargas de YouTube y
-búsquedas (también la de YouTube y las de adultos) funcionando. Interfaz en **Material 3
-Expressive**, con los colores del fondo de pantalla. Lo que queda por probar está en `CLAUDE.md`.
+<p align="center"><img alt="versión: 0.2.4" src="https://img.shields.io/badge/versi%C3%B3n-0.2.4-2E7D32"> <img alt="Android: 12+ arm64" src="https://img.shields.io/badge/Android-12%2B%20arm64-3DDC84?logo=android&logoColor=white"> <img alt="yt--dlp: FFmpeg" src="https://img.shields.io/badge/yt----dlp-FFmpeg-FF0000"> <img alt="Kotlin: Compose" src="https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white"></p>
+
+<p align="center">
+  <img src="docs/capturas/linvideo-descargar.webp" width="220" alt="Descargar un enlace">
+  <img src="docs/capturas/linvideo-buscar.webp" width="220" alt="Buscar en YouTube">
+</p>
+
+Es la versión para Android de [LinVideo](https://github.com/baltamir1978/LinVideo), la app de Linux, con yt-dlp y FFmpeg dentro de la app. No es un port línea a línea: se escribe en Kotlin con LinVideo como especificación, con los mismos comportamientos y textos (el plan está en `LinVideo-Android.md`). Va como APK suelto, fuera de Google Play.
+
+## Descargar
+
+El APK firmado de la última versión está en **[Releases](../../releases/latest)**: se descarga y se abre en el móvil.
 
 ## Qué hace
 

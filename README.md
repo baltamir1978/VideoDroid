@@ -40,6 +40,7 @@ El APK firmado de la última versión está en **[Releases](../../releases/lates
 - Nombres de archivo limpios (sin identificador, emojis, «Official Video»…), metadatos,
   subtítulos, límite de velocidad, `cookies.txt` y opciones extra de yt-dlp.
 - yt-dlp se **actualiza solo** una vez al día, o a mano desde Ajustes.
+- **Modo escritorio** (pantallas grandes, ventanas y plegables): riel de navegación y contenido centrado, sin recrearse al cambiar el tamaño de la ventana.
 - Guarda en `Download/LinVideo` (o la subcarpeta que se elija), sin pedir permisos, y los archivos
   aparecen en la galería y en la app de música.
 

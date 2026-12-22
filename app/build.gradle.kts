@@ -20,8 +20,8 @@ android {
         resValue("string", "app_name", if (soloYouTube) "YouAudio" else "LinVideo")
         minSdk = 31          // Android 12: los colores del fondo de pantalla (Material You), como los demás *Droid
         targetSdk = 36
-        versionCode = 6
-        versionName = "0.2.4"
+        versionCode = 7
+        versionName = "0.2.5"
         // yt-dlp, Python y FFmpeg van como binarios nativos: sólo arm64 para que el APK no pese el doble.
         ndk { abiFilters += "arm64-v8a" }
     }

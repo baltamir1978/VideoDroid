@@ -44,6 +44,10 @@ El APK firmado de la última versión está en **[Releases](../../releases/lates
 - Guarda en `Download/LinVideo` (o la subcarpeta que se elija), sin pedir permisos, y los archivos
   aparecen en la galería y en la app de música.
 
+## Compatible con Jarvis
+
+La app tiene una puerta para [Jarvis](https://github.com/baltamir1978/droid-common) (un asistente personal): desde él se puede buscar vídeos, descargarlos (vídeo o sólo audio), ver cómo van las descargas y cancelarlas. Es un proveedor de contenido (`JarvisDoor`, sobre `JarvisLink` de droid-common) que sólo contesta a la app del asistente, comprobando su firma; sin ella instalada no hace nada.
+
 ## Compilar
 
 Android 12 o posterior, arm64. Con el JDK 17 y el SDK 37 (AGP 9.5, Gradle 9.9, Kotlin 2.4; la

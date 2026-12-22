@@ -10,6 +10,12 @@ Android. Ante cualquier duda, leer el módulo de Python equivalente (tabla del p
 
 ## Estado (25-nov-2026)
 
+**0.2.5 (22-dic-2026; sólo compilada: el emulador de plex es x86 y la app es arm64): la puerta para Jarvis.**
+`JarvisDoor` (`droid-common/JarvisLink`, proveedor `<paquete>.jarvis`) deja que la app del asistente busque y
+descargue: `buscar` (YouTube por defecto; `video`/`audio` buscan en todas las de ese tipo; la categoría de
+adultos no se le ofrece), `descargar` (`QueueHub.add`, con `tipo` video/audio opcional), `descargas` y
+`cancelar`. **Toda función nueva debe tener su orden ahí.**
+
 **0.2.4 (25-nov-2026): edición «sólo YouTube» (YouAudio).** La pidió Bruno para una amiga
 («que solo puedas elegir de YouTube»). Es el mismo código: `./gradlew assembleRelease -Pedicion=youtube`
 saca `es.altamirano.youaudio` («YouAudio», nombre que eligió Bruno), que convive con LinVideo en el mismo móvil y se
